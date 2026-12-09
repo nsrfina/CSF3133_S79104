@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <div class="main-content">
+
+        <!-- Banner Section -->
+        <section id="about">
+
+            <div class="banner">
+
+                <img src="banner.jpg" alt="KampusFit Banner">
+
+                <div class="banner-text">
+                    <h1>KampusFit Club</h1>
+                    <p>Train Together. Stay Healthy. Achieve More.</p>
+                </div>
+
+            </div>
+
+            <div class="about-section">
+                <h2>About Us</h2>
+
+                <p>
+                    KampusFit Club promotes a healthy and active
+                    lifestyle among university students through
+                    fitness activities, workout sessions and health
+                    awareness programmes.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Coach Section -->
+        <section id="coach">
+
+            <h2>Meet Our Coach</h2>
+
+            <div class="profile-card">
+
+                <img src="coach.jpg" alt="Coach">
+
+                <h3>Chloe L.K</h3>
+
+                <h4>Fitness Coach</h4>
+
+                <p>
+                    Certified fitness trainer with over five years
+                    of experience helping students improve their
+                    health and fitness goals.
+                </p>
+
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+
+                <button>Contact</button>
+
+            </div>
+
+        </section>
+
+        <!-- Join Section -->
+        <section id="join">
+
+            <div class="join-container">
+
+                <div class="form-box">
+
+                    <h2>Join KampusFit Club</h2>
+
+                    <!-- Progress Bar -->
+                    <div class="progress-container">
+
+                        <div class="progress-bar" id="progressBar">
+                            <span id="progressText">0%</span>
+                        </div>
+
+                    </div>
+
+                    <p id="readyMessage"></p>
+
+                    <!-- Membership Form -->
+                    <form>
+
+                        <label>Name</label>
+                        <input type="text" id="name" required>
+
+                        <label>Email</label>
+                        <input type="email" id="email" required>
+
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone" required>
+
+                        <label>Preferred Activity</label>
+                        <select id="activity" required>
+                            <option value="">Select Activity</option>
+                            <option>Yoga</option>
+                            <option>Running</option>
+                            <option>Gym Workout</option>
+                            <option>Cycling</option>
+                        </select>
+
+                        <button type="submit">
+                            Submit
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="lab7_ExerB.js"></script>
+
+</body>
+
+</html>

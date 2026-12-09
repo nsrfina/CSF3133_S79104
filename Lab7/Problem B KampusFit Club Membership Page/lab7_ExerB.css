@@ -1,0 +1,227 @@
+/* General Settings */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Side Navigation */
+
+.sidenav {
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    width: 180px;
+    height: 100%;
+
+    background-color: #5F9EA0;
+
+    padding-top: 20px;
+}
+
+.sidenav a {
+    display: block;
+    padding: 15px;
+
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.sidenav a:hover {
+    background-color: #4caf50;
+}
+
+/* Main Content */
+
+.main-content {
+    margin-left: 180px;
+}
+
+/* Banner */
+
+.banner {
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background-color: rgba(0,0,0,0.5);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px 40px;
+
+    border-radius: 10px;
+}
+
+/* About Section */
+
+.about-section {
+    padding: 30px;
+}
+
+/* Coach Section */
+
+#coach {
+    padding: 30px;
+}
+
+.profile-card {
+    width: 320px;
+
+    margin: auto;
+
+    text-align: center;
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.profile-card img {
+    width: 150px;
+    height: 150px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 5px;
+    color: #2e7d32;
+    text-decoration: none;
+}
+
+/* Join Section */
+
+.join-container {
+    background-image: url("join-bg.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    padding: 60px;
+}
+
+.form-box {
+    width: 400px;
+
+    background-color: rgba(255,255,255,0.9);
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    margin: auto;
+}
+
+/* Progress Bar */
+
+.progress-container {
+    width: 100%;
+    height: 25px;
+
+    background-color: #ddd;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    width: 0%;
+
+    height: 100%;
+
+    background-color: #4caf50;
+
+    color: white;
+
+    text-align: center;
+
+    line-height: 25px;
+
+    transition: width 0.3s;
+}
+
+/* Form */
+
+input,
+select {
+    width: 100%;
+
+    padding: 10px;
+
+    margin-top: 5px;
+    margin-bottom: 15px;
+
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 15px;
+
+    border: none;
+
+    background-color: #5F9EA0;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #A9A9A9;
+}
+
+#readyMessage {
+    color: green;
+    font-weight: bold;
+}
+
+/* Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .sidenav {
+        width: 140px;
+    }
+
+    .main-content {
+        margin-left: 140px;
+    }
+
+    .form-box {
+        width: 90%;
+    }
+
+}
